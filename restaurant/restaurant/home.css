@@ -1,0 +1,97 @@
+body {
+    background-image: url("hot coffee.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 10vh;
+    margin: 0;
+}
+.logo img
+{
+    width: 150px;
+    height: auto;
+    position: absolute;
+    top: -370px;
+    left: 1720px;
+}
+
+h1{
+    font-size: 50px;
+    font-weight: bolder;
+    position: absolute;
+    top: -650px;
+    left: 450px;
+}
+
+h2{
+    font-size:160px;
+    font-weight: bold;
+    position: relative;
+    top: -150px;
+    left: 10px;
+    text-align: center;
+    color:  gold;
+    font-style: italic;
+    letter-spacing: 3px;
+    border-bottom: 20px ;
+}
+
+p{
+    font-size: 35px;
+    font-weight: lighter;
+    position: relative;
+    left: 12px;
+}
+hr{
+    color: maroon;
+    position: relative;
+    bottom: 380px;
+   
+}
+.items {
+    font-weight: bold;
+    font-size: 35px;
+    position: relative;
+    left: 0;
+    top: -250px;
+    letter-spacing: 3px;
+    word-spacing: 6px;
+    background-color: white;
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    box-sizing: border-box;
+}
+
+.items a {
+    text-decoration: none;
+    color: black;
+    margin: 0 12px;
+}
+
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+    width: 100%;
+    background-color: gainsboro;
+    color: brown;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 25px;
+}
+
+footer p {
+    margin: 0;
+}
