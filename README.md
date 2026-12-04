@@ -524,7 +524,7 @@ Menu.html
 Admin.html
 ![alt text](image-3.png)
 Contact.html
-
+![alt text](image-4.png)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
